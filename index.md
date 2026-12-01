@@ -1,8 +1,8 @@
 ---
-title: YOUR NAME
+title: Caglarsa
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, Caglarsa 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
